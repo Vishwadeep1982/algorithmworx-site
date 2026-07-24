@@ -1,0 +1,116 @@
+/* Assessment tool styles — relies on tokens defined in style.css */
+
+.assessment-wrap{
+  max-width:720px;
+  margin:0 auto;
+  padding:48px 0 90px;
+}
+
+.a-intro{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius-m);
+  padding:40px 36px;
+}
+.a-intro h1{font-size:32px;margin:0 0 16px;}
+.a-intro .lede{margin:0 0 28px;font-size:16px;}
+
+.a-btn-row{display:flex;gap:12px;flex-wrap:wrap;}
+
+.ledger-strip{display:flex;gap:4px;margin-bottom:22px;}
+.ledger-tick{flex:1;height:5px;border-radius:3px;background:var(--line);transition:background .25s ease;}
+.ledger-tick.done{background:var(--brass);}
+.progress-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;
+  color:var(--ink-soft);
+  margin-bottom:10px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.qcard{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius-m);
+  padding:36px;
+}
+.qcat{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  color:var(--blue);
+  background:var(--blue-soft);
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:6px;
+  margin-bottom:16px;
+}
+.qtext{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:600;line-height:1.35;margin:0 0 24px;}
+.options{display:flex;flex-direction:column;gap:10px;}
+.opt{
+  text-align:left;
+  background:var(--bg);
+  border:1.5px solid var(--line);
+  border-radius:10px;
+  padding:15px 18px;
+  font-family:'Inter',sans-serif;
+  font-size:15px;
+  color:var(--ink);
+  cursor:pointer;
+  transition:border-color .15s ease, background .15s ease;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  width:100%;
+}
+.opt:hover{border-color:var(--brass);background:var(--brass-soft);}
+.opt .dot{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink-soft);flex-shrink:0;}
+.opt.selected{border-color:var(--brass);background:var(--brass-soft);}
+.opt.selected .dot{background:var(--brass);border-color:var(--brass);}
+
+.nav-row-quiz{display:flex;justify-content:space-between;margin-top:26px;}
+
+.a-results{display:none;}
+.score-panel{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius-m);
+  padding:40px 36px;
+  text-align:center;
+}
+.score-eyebrow{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:6px;
+}
+.gauge-wrap{position:relative;width:220px;margin:18px auto 6px;}
+.score-num{font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;position:absolute;top:58%;left:50%;transform:translate(-50%,-50%);}
+.score-max{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-soft);position:absolute;top:74%;left:50%;transform:translate(-50%,-50%);}
+.band-pill{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.04em;padding:6px 14px;border-radius:100px;margin:10px 0 6px;font-weight:600;}
+.band-desc{font-size:15px;color:var(--ink-soft);line-height:1.6;max-width:52ch;margin:10px auto 0;}
+
+.a-breakdown{margin-top:28px;text-align:left;}
+.a-breakdown h3{font-family:'Space Grotesk',sans-serif;font-size:15px;margin:0 0 14px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:0.04em;font-weight:600;}
+.ledger-row{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;background:var(--bg);border:1px solid var(--line);border-radius:9px;margin-bottom:8px;}
+.ledger-row .cat-name{font-size:14px;font-weight:500;}
+.status-pill{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.03em;padding:4px 10px;border-radius:100px;font-weight:600;white-space:nowrap;}
+.status-governed{background:var(--green-soft);color:var(--green);}
+.status-developing{background:var(--amber-soft);color:var(--amber);}
+.status-risk{background:var(--red-soft);color:var(--red);}
+
+.a-cta-box{margin-top:32px;padding-top:28px;border-top:1px solid var(--line);}
+.a-cta-box p{font-size:14px;color:var(--ink-soft);margin-bottom:16px;}
+.a-cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+
+@media (max-width:600px){
+  .a-intro,.qcard,.score-panel{padding:26px 22px;}
+  .a-intro h1{font-size:26px;}
+  .qtext{font-size:19px;}
+  .a-cta-row{flex-direction:column;}
+  .a-cta-row .btn{width:100%;}
+}

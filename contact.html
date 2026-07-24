@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | AlgorithmWorx</title>
+<meta name="description" content="Book a governance readiness call with AlgorithmWorx to talk about deploying AI at scale.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">Algorithm<span>Worx</span></a>
+    <nav class="main-links">
+      <a href="services.html">Services</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="approach.html">Our Approach</a>
+      <a href="insights/index.html">Insights</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="assessment.html" class="btn secondary">Governance Assessment</a>
+      <a href="contact.html" class="btn">Book a Call</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M2 5H20M2 11H20M2 17H20" stroke="#1B2028" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom:20px;">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1 style="max-width:18ch;">Let's talk about where your AI program actually stands.</h1>
+      <p class="lede">Tell us a bit about your situation and we'll follow up to schedule a call. No sales script — just a real conversation about what's working, what's stuck, and whether we're a fit to help.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="container">
+      <div class="grid cols-2" style="align-items:start;gap:60px;">
+
+        <div>
+          <!--
+            NOTE FOR DEPLOYMENT:
+            This form is written to work automatically if hosted on Netlify (via the
+            data-netlify="true" attribute and hidden "form-name" field below).
+            If you deploy elsewhere (Vercel, GitHub Pages, custom host), you'll need
+            to either:
+              1) Point the form's "action" at a form backend like Formspree
+                 (https://formspree.io) or Getform, or
+              2) Wire up your own backend endpoint to receive submissions.
+            The JS at the bottom shows a confirmation message on submit for any
+            setup — swap in real success/error handling once a backend is connected.
+          -->
+          <form id="contact-form" class="form-grid" name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-row">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company">
+            </div>
+            <div class="form-row">
+              <label for="stage">Where are you in your AI journey?</label>
+              <select id="stage" name="stage">
+                <option>Exploring / no pilot yet</option>
+                <option>Running one or more pilots</option>
+                <option>Trying to move a pilot to production</option>
+                <option>Already in production, need governance</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">What's going on?</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send & Book a Call</button>
+          </form>
+          <p id="form-confirm" class="small-note" style="display:none;margin-top:16px;">Thanks — we'll be in touch shortly to schedule a time.</p>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:20px;">
+            <h3>Prefer to see where you stand first?</h3>
+            <p>Take the 5-minute Governance Readiness Assessment before we talk — it'll make the conversation more useful for both of us.</p>
+            <a href="assessment.html" class="btn secondary" style="margin-top:16px;">Take the Assessment</a>
+          </div>
+          <div class="card">
+            <h3>Direct contact</h3>
+            <p style="margin-bottom:6px;"><strong>Email:</strong> hello@algorithmworx.com</p>
+            <p style="margin-bottom:0;"><strong>Response time:</strong> within 1 business day</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="brand">Algorithm<span>Worx</span></a>
+        <p>AI governance and deployment-at-scale advisory for enterprise and growing businesses.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="approach.html">Our Approach</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#governance">AI Governance & Risk</a></li>
+          <li><a href="services.html#agents">Agent Deployment</a></li>
+          <li><a href="services.html#strategy">GenAI Strategy</a></li>
+          <li><a href="services.html#data">Data Foundations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="insights/index.html">Insights Hub</a></li>
+          <li><a href="assessment.html">Governance Assessment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> AlgorithmWorx. All rights reserved.</span>
+      <span>Governance-first AI deployment advisory.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function(e){
+    // If no real backend is connected yet, prevent a broken submit and show a note instead.
+    // Once a backend (Netlify Forms, Formspree, etc.) is wired up, this can be removed
+    // so the form submits normally.
+    var hasBackend = false; // set true once a real form backend is connected
+    if(!hasBackend){
+      e.preventDefault();
+      document.getElementById('form-confirm').style.display = 'block';
+      document.getElementById('form-confirm').textContent = 'Form backend not yet connected — see the note in the page source for setup steps.';
+    }
+  });
+</script>
+</body>
+</html>

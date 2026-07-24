@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Governance Readiness Assessment | AlgorithmWorx</title>
+<meta name="description" content="Take AlgorithmWorx's 5-minute self-assessment to see where your AI governance program actually stands.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/assessment.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">Algorithm<span>Worx</span></a>
+    <nav class="main-links">
+      <a href="services.html">Services</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="approach.html">Our Approach</a>
+      <a href="insights/index.html">Insights</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="assessment.html" class="btn secondary active">Governance Assessment</a>
+      <a href="contact.html" class="btn">Book a Call</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M2 5H20M2 11H20M2 17H20" stroke="#1B2028" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="assessment-wrap">
+
+  <!-- INTRO -->
+  <div class="a-intro" id="intro-screen">
+    <span class="eyebrow">5-Minute Self-Assessment</span>
+    <h1>AI Governance Readiness Assessment</h1>
+    <p class="lede">Most organizations can't say how many AI agents they're running, what those agents can access, or who's accountable for them. Answer 8 quick questions to see where your program actually stands — and where the exposure is.</p>
+    <div class="meta-row" style="margin:0 0 28px;">
+      <span><b>8</b> questions</span>
+      <span><b>~5</b> minutes</span>
+      <span><b>No email required</b> to see results</span>
+    </div>
+    <div class="a-btn-row">
+      <button class="btn" onclick="startQuiz()">Start Assessment →</button>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz-screen" style="display:none;">
+    <div class="progress-label">
+      <span id="progress-text">Question 1 of 8</span>
+      <span id="progress-cat">INVENTORY</span>
+    </div>
+    <div class="ledger-strip" id="ledger-strip"></div>
+    <div class="qcard">
+      <div class="qcat" id="q-category">Category</div>
+      <p class="qtext" id="q-text">Question text</p>
+      <div class="options" id="q-options"></div>
+      <div class="nav-row-quiz">
+        <button class="btn secondary" id="back-btn" onclick="prevQuestion()">← Back</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div class="a-results" id="results-screen">
+    <div class="score-panel">
+      <div class="score-eyebrow">Your Governance Readiness Score</div>
+      <div class="gauge-wrap">
+        <svg viewBox="0 0 220 130" width="220">
+          <path d="M 20 110 A 90 90 0 0 1 200 110" fill="none" stroke="#E3E2DC" stroke-width="16" stroke-linecap="round"/>
+          <path id="gauge-arc" d="M 20 110 A 90 90 0 0 1 200 110" fill="none" stroke="#A8783C" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 283" />
+        </svg>
+        <div class="score-num" id="score-num">0</div>
+        <div class="score-max">out of 100</div>
+      </div>
+      <div class="band-pill" id="band-pill">Band</div>
+      <p class="band-desc" id="band-desc">Description</p>
+
+      <div class="a-breakdown">
+        <h3>Breakdown by Area</h3>
+        <div id="breakdown-list"></div>
+      </div>
+
+      <div class="a-cta-box">
+        <p>This is a directional self-assessment, not an audit. Talk to us about what's actually creating risk in your environment — and how Microsoft Agent 365 or another governance approach might fit.</p>
+        <div class="a-cta-row">
+          <a href="contact.html" class="btn">Book a Governance Readiness Call</a>
+          <button class="btn secondary" onclick="restartQuiz()">Retake Assessment</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="brand">Algorithm<span>Worx</span></a>
+        <p>AI governance and deployment-at-scale advisory for enterprise and growing businesses.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="approach.html">Our Approach</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#governance">AI Governance & Risk</a></li>
+          <li><a href="services.html#agents">Agent Deployment</a></li>
+          <li><a href="services.html#strategy">GenAI Strategy</a></li>
+          <li><a href="services.html#data">Data Foundations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="insights/index.html">Insights Hub</a></li>
+          <li><a href="assessment.html">Governance Assessment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> AlgorithmWorx. All rights reserved.</span>
+      <span>Governance-first AI deployment advisory.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+const questions = [
+  {
+    category: "INVENTORY",
+    text: "Do you have a current inventory of every AI agent, copilot, or automation tool running in your organization?",
+    options: [
+      { label: "Yes — maintained and updated regularly", points: 3 },
+      { label: "Partial — we know about some, likely not all", points: 1.5 },
+      { label: "No — we don't have a formal inventory", points: 0 }
+    ]
+  },
+  {
+    category: "OWNERSHIP",
+    text: "For the AI agents you know about, is there a named owner responsible for each one?",
+    options: [
+      { label: "Yes, every agent has a clear, documented owner", points: 3 },
+      { label: "Some do, informally", points: 1.5 },
+      { label: "No — ownership is unclear or assumed", points: 0 }
+    ]
+  },
+  {
+    category: "IDENTITY & ACCESS",
+    text: "Do your AI agents have their own managed identities (separate from a shared or personal login), with scoped access to only what they need?",
+    options: [
+      { label: "Yes — agents have managed identities and least-privilege access", points: 3 },
+      { label: "Some agents do; many use shared or over-provisioned access", points: 1 },
+      { label: "Not sure / no formal approach", points: 0 }
+    ]
+  },
+  {
+    category: "MONITORING",
+    text: "If an AI agent took an unexpected or incorrect action today, how would you find out?",
+    options: [
+      { label: "Automated monitoring and alerting would flag it", points: 3 },
+      { label: "We'd probably find out from a user complaint or downstream issue", points: 1 },
+      { label: "We likely wouldn't know unless it caused visible damage", points: 0 }
+    ]
+  },
+  {
+    category: "POLICY",
+    text: "Is there a written policy governing how new AI agents get approved, built, and deployed?",
+    options: [
+      { label: "Yes, and teams generally follow it", points: 3 },
+      { label: "A policy exists but isn't consistently followed", points: 1.5 },
+      { label: "No formal policy exists", points: 0 }
+    ]
+  },
+  {
+    category: "DATA GOVERNANCE",
+    text: "Are the data sources your AI agents pull from covered by the same access and sensitivity controls as the rest of your data estate?",
+    options: [
+      { label: "Yes, consistently", points: 3 },
+      { label: "Mostly, with some gaps we're aware of", points: 1.5 },
+      { label: "Unclear — agents may access data outside normal controls", points: 0 }
+    ]
+  },
+  {
+    category: "COMPLIANCE",
+    text: "If a regulator, auditor, or major customer asked you to demonstrate how you govern AI decision-making, could you produce documentation today?",
+    options: [
+      { label: "Yes, we could produce it with minimal prep", points: 3 },
+      { label: "We'd need real time to assemble it", points: 1.5 },
+      { label: "No — we have little to nothing documented", points: 0 }
+    ]
+  },
+  {
+    category: "SCALE READINESS",
+    text: "When a team wants to move an AI pilot into production, what typically happens?",
+    options: [
+      { label: "There's a clear, repeatable process to evaluate and promote it", points: 3 },
+      { label: "It happens case-by-case, usually slowly", points: 1 },
+      { label: "Pilots mostly stall and never reach production", points: 0 }
+    ]
+  }
+];
+
+let current = 0;
+let answers = new Array(questions.length).fill(null);
+
+function startQuiz(){
+  document.getElementById('intro-screen').style.display = 'none';
+  document.getElementById('quiz-screen').style.display = 'block';
+  buildLedger();
+  renderQuestion();
+}
+
+function buildLedger(){
+  const strip = document.getElementById('ledger-strip');
+  strip.innerHTML = '';
+  questions.forEach((_, i) => {
+    const tick = document.createElement('div');
+    tick.className = 'ledger-tick';
+    tick.id = 'tick-' + i;
+    strip.appendChild(tick);
+  });
+}
+
+function updateLedger(){
+  questions.forEach((_, i) => {
+    document.getElementById('tick-' + i).classList.toggle('done', answers[i] !== null);
+  });
+}
+
+function renderQuestion(){
+  const q = questions[current];
+  document.getElementById('progress-text').textContent = `Question ${current+1} of ${questions.length}`;
+  document.getElementById('progress-cat').textContent = q.category;
+  document.getElementById('q-category').textContent = q.category;
+  document.getElementById('q-text').textContent = q.text;
+
+  const optWrap = document.getElementById('q-options');
+  optWrap.innerHTML = '';
+  q.options.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt' + (answers[current] === i ? ' selected' : '');
+    btn.innerHTML = `<span class="dot"></span>${opt.label}`;
+    btn.onclick = () => selectOption(i);
+    optWrap.appendChild(btn);
+  });
+
+  document.getElementById('back-btn').style.visibility = current === 0 ? 'hidden' : 'visible';
+  updateLedger();
+}
+
+function selectOption(i){
+  answers[current] = i;
+  updateLedger();
+  setTimeout(() => {
+    if(current < questions.length - 1){
+      current++;
+      renderQuestion();
+    } else {
+      showResults();
+    }
+  }, 220);
+  renderQuestion();
+}
+
+function prevQuestion(){
+  if(current > 0){
+    current--;
+    renderQuestion();
+  }
+}
+
+function showResults(){
+  document.getElementById('quiz-screen').style.display = 'none';
+  document.getElementById('results-screen').style.display = 'block';
+
+  let total = 0;
+  const catScores = [];
+  questions.forEach((q, i) => {
+    const ansIdx = answers[i];
+    const pts = ansIdx !== null ? q.options[ansIdx].points : 0;
+    total += pts;
+    catScores.push({ category: q.category, points: pts });
+  });
+
+  const maxTotal = questions.length * 3;
+  const scoreOutOf100 = Math.round((total / maxTotal) * 100);
+
+  const circumference = 283;
+  const arc = document.getElementById('gauge-arc');
+  const fillLength = (scoreOutOf100 / 100) * circumference;
+  arc.setAttribute('stroke-dasharray', `${fillLength} ${circumference}`);
+
+  let colorForScore = '#B5503F';
+  if(scoreOutOf100 >= 70) colorForScore = '#3F7A5C';
+  else if(scoreOutOf100 >= 40) colorForScore = '#A8783C';
+  arc.setAttribute('stroke', colorForScore);
+
+  document.getElementById('score-num').textContent = scoreOutOf100;
+
+  let band, bandClass, desc;
+  if(scoreOutOf100 >= 75){
+    band = 'GOVERNED';
+    bandClass = 'status-governed';
+    desc = "You've built real governance infrastructure. The gap now is usually consistency — making sure new agents and use cases get onboarded into the same model as the ones you've already covered.";
+  } else if(scoreOutOf100 >= 45){
+    band = 'DEVELOPING';
+    bandClass = 'status-developing';
+    desc = "You have real building blocks in place, but likely with inconsistent coverage — some agents are governed well, others are running with little oversight. That gap is usually where audit and security exposure hides.";
+  } else {
+    band = 'AT RISK';
+    bandClass = 'status-risk';
+    desc = "Your AI program is likely running ahead of your ability to see or control it. This is the most common starting point we see — and the most fixable, if it's addressed before scale makes it harder.";
+  }
+
+  const pill = document.getElementById('band-pill');
+  pill.textContent = band;
+  pill.className = 'band-pill ' + bandClass;
+  document.getElementById('band-desc').textContent = desc;
+
+  const list = document.getElementById('breakdown-list');
+  list.innerHTML = '';
+  catScores.forEach(c => {
+    const pct = c.points / 3;
+    let status, cls;
+    if(pct >= 0.85){ status = 'Governed'; cls = 'status-governed'; }
+    else if(pct >= 0.4){ status = 'Developing'; cls = 'status-developing'; }
+    else { status = 'At Risk'; cls = 'status-risk'; }
+
+    const row = document.createElement('div');
+    row.className = 'ledger-row';
+    row.innerHTML = `<span class="cat-name">${c.category}</span><span class="status-pill ${cls}">${status}</span>`;
+    list.appendChild(row);
+  });
+}
+
+function restartQuiz(){
+  current = 0;
+  answers = new Array(questions.length).fill(null);
+  document.getElementById('results-screen').style.display = 'none';
+  document.getElementById('intro-screen').style.display = 'block';
+}
+</script>
+</body>
+</html>
