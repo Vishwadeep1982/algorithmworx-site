@@ -1,0 +1,106 @@
+<svg viewBox="0 0 1200 620" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <style>
+      .label{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.06em;text-transform:uppercase;}
+      .stage-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;}
+      .stage-body{font-family:'Inter',sans-serif;font-size:14.5px;}
+      .num{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:15px;}
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="620" fill="#F6F6F3"/>
+
+  <!-- Title -->
+  <text x="60" y="56" class="label" fill="#A8783C">THE ALGORITHMWORX FRAMEWORK</text>
+  <text x="60" y="94" class="stage-title" font-size="30" fill="#1B2028">Deploy-Govern-Scale</text>
+  <text x="60" y="122" class="stage-body" fill="#525A66">A repeatable path from first AI pilot to governed, monitored production.</text>
+
+  <!-- Connecting rail -->
+  <line x1="120" y1="185" x2="1120" y2="185" stroke="#CFCEC6" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round"/>
+
+  <!-- Stage 1: ASSESS -->
+  <g>
+    <circle cx="180" cy="185" r="34" fill="#FFFFFF" stroke="#A8783C" stroke-width="2.5"/>
+    <text x="180" y="192" text-anchor="middle" class="num" fill="#A8783C">01</text>
+    <rect x="90" y="250" width="180" height="300" rx="14" fill="#FFFFFF" stroke="#E3E2DC" stroke-width="1.5"/>
+    <rect x="90" y="250" width="180" height="6" rx="3" fill="#A8783C"/>
+    <text x="115" y="292" class="label" fill="#2C5266">ASSESS</text>
+    <text x="115" y="322" class="stage-title" fill="#1B2028">Assess</text>
+    <text x="115" y="352" class="stage-body" fill="#525A66">
+      <tspan x="115" dy="0">AI &amp; agent inventory,</tspan>
+      <tspan x="115" dy="20">maturity scoring, and risk</tspan>
+      <tspan x="115" dy="20">mapping — you leave</tspan>
+      <tspan x="115" dy="20">knowing exactly what you</tspan>
+      <tspan x="115" dy="20">have and where the</tspan>
+      <tspan x="115" dy="20">exposure is.</tspan>
+    </text>
+    <text x="115" y="510" class="label" fill="#8A93A0">OUTPUT</text>
+    <text x="115" y="530" class="stage-body" fill="#1B2028" font-weight="600">Full AI/agent inventory</text>
+  </g>
+
+  <!-- Stage 2: DESIGN -->
+  <g>
+    <circle cx="420" cy="185" r="34" fill="#FFFFFF" stroke="#A8783C" stroke-width="2.5"/>
+    <text x="420" y="192" text-anchor="middle" class="num" fill="#A8783C">02</text>
+    <rect x="330" y="250" width="180" height="300" rx="14" fill="#FFFFFF" stroke="#E3E2DC" stroke-width="1.5"/>
+    <rect x="330" y="250" width="180" height="6" rx="3" fill="#A8783C"/>
+    <text x="355" y="292" class="label" fill="#2C5266">DESIGN</text>
+    <text x="355" y="322" class="stage-title" fill="#1B2028">Design</text>
+    <text x="355" y="352" class="stage-body" fill="#525A66">
+      <tspan x="355" dy="0">Governance policy,</tspan>
+      <tspan x="355" dy="20">identity/access architecture,</tspan>
+      <tspan x="355" dy="20">and control-plane design</tspan>
+      <tspan x="355" dy="20">(including Agent 365 where</tspan>
+      <tspan x="355" dy="20">applicable) — built around</tspan>
+      <tspan x="355" dy="20">how you actually operate.</tspan>
+    </text>
+    <text x="355" y="510" class="label" fill="#8A93A0">OUTPUT</text>
+    <text x="355" y="530" class="stage-body" fill="#1B2028" font-weight="600">Governance &amp; access model</text>
+  </g>
+
+  <!-- Stage 3: DEPLOY -->
+  <g>
+    <circle cx="660" cy="185" r="34" fill="#FFFFFF" stroke="#A8783C" stroke-width="2.5"/>
+    <text x="660" y="192" text-anchor="middle" class="num" fill="#A8783C">03</text>
+    <rect x="570" y="250" width="180" height="300" rx="14" fill="#FFFFFF" stroke="#E3E2DC" stroke-width="1.5"/>
+    <rect x="570" y="250" width="180" height="6" rx="3" fill="#A8783C"/>
+    <text x="595" y="292" class="label" fill="#2C5266">DEPLOY</text>
+    <text x="595" y="322" class="stage-title" fill="#1B2028">Deploy</text>
+    <text x="595" y="352" class="stage-body" fill="#525A66">
+      <tspan x="595" dy="0">Pilot-to-production rollout</tspan>
+      <tspan x="595" dy="20">with change management,</tspan>
+      <tspan x="595" dy="20">so adoption doesn't stall</tspan>
+      <tspan x="595" dy="20">on the technical work</tspan>
+      <tspan x="595" dy="20">being "done."</tspan>
+    </text>
+    <text x="595" y="510" class="label" fill="#8A93A0">OUTPUT</text>
+    <text x="595" y="530" class="stage-body" fill="#1B2028" font-weight="600">Live, governed production</text>
+  </g>
+
+  <!-- Stage 4: MONITOR -->
+  <g>
+    <circle cx="900" cy="185" r="34" fill="#FFFFFF" stroke="#A8783C" stroke-width="2.5"/>
+    <text x="900" y="192" text-anchor="middle" class="num" fill="#A8783C">04</text>
+    <rect x="810" y="250" width="180" height="300" rx="14" fill="#FFFFFF" stroke="#E3E2DC" stroke-width="1.5"/>
+    <rect x="810" y="250" width="180" height="6" rx="3" fill="#A8783C"/>
+    <text x="835" y="292" class="label" fill="#2C5266">MONITOR</text>
+    <text x="835" y="322" class="stage-title" fill="#1B2028">Monitor</text>
+    <text x="835" y="352" class="stage-body" fill="#525A66">
+      <tspan x="835" dy="0">Observability, audit trails,</tspan>
+      <tspan x="835" dy="20">and continuous compliance</tspan>
+      <tspan x="835" dy="20">— governance as a living</tspan>
+      <tspan x="835" dy="20">system, not a one-time</tspan>
+      <tspan x="835" dy="20">document.</tspan>
+    </text>
+    <text x="835" y="510" class="label" fill="#8A93A0">OUTPUT</text>
+    <text x="835" y="530" class="stage-body" fill="#1B2028" font-weight="600">Continuous audit-readiness</text>
+  </g>
+
+  <!-- Loop-back arrow: Monitor feeds back to Assess -->
+  <path d="M 900 585 C 900 610, 180 610, 180 585" fill="none" stroke="#2C5266" stroke-width="2" stroke-dasharray="4 6"/>
+  <polygon points="180,585 172,570 188,570" fill="#2C5266"/>
+  <text x="540" y="608" text-anchor="middle" class="label" fill="#2C5266" font-size="11">CONTINUOUS — NEW AGENTS AND USE CASES RE-ENTER AT ASSESS</text>
+
+  <!-- Right-side branding tag -->
+  <text x="1120" y="56" text-anchor="end" class="label" fill="#8A93A0">ALGORITHMWORX</text>
+</svg>
