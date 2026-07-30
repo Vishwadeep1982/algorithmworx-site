@@ -1,0 +1,171 @@
+/* Client status page — extends the shared design system in style.css */
+
+.portal-header{
+  background:var(--ink);
+  color:#fff;
+  padding:22px 0;
+}
+.portal-header .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.portal-header .brand{color:#fff;}
+.portal-header .brand span{color:var(--brass);}
+.portal-badge{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  color:#C7CBD1;
+  border:1px solid #3A424E;
+  padding:6px 12px;
+  border-radius:100px;
+}
+
+.engagement-head{
+  padding:44px 0 36px;
+  border-bottom:1px solid var(--line);
+}
+.engagement-head h1{font-size:clamp(26px,3.5vw,36px);margin-bottom:6px;}
+.engagement-meta{
+  display:flex;
+  gap:26px;
+  flex-wrap:wrap;
+  margin-top:18px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12.5px;
+  color:var(--ink-soft);
+}
+.engagement-meta b{color:var(--ink);}
+
+/* Stage tracker */
+.stage-tracker{
+  display:flex;
+  gap:0;
+  margin:34px 0 0;
+}
+.stage-node{
+  flex:1;
+  position:relative;
+  padding-top:20px;
+}
+.stage-node .dot{
+  width:16px;height:16px;border-radius:50%;
+  background:var(--surface);
+  border:2.5px solid var(--line-strong);
+  position:absolute;
+  top:0;
+  left:0;
+}
+.stage-node.done .dot{background:var(--green);border-color:var(--green);}
+.stage-node.current .dot{background:var(--brass);border-color:var(--brass);box-shadow:0 0 0 4px var(--brass-soft);}
+.stage-node .rail{
+  position:absolute;
+  top:7px;
+  left:16px;
+  right:-4px;
+  height:2px;
+  background:var(--line-strong);
+}
+.stage-node.done .rail{background:var(--green);}
+.stage-node:last-child .rail{display:none;}
+.stage-node .stage-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-top:14px;
+  display:block;
+}
+.stage-node.current .stage-label{color:var(--brass-deep);font-weight:600;}
+.stage-node.done .stage-label{color:var(--green);}
+.stage-node .stage-name{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:600;
+  font-size:15px;
+  margin-top:2px;
+}
+@media (max-width:700px){
+  .stage-tracker{flex-direction:column;gap:22px;}
+  .stage-node .rail{display:none;}
+}
+
+/* Inventory table */
+.inv-table{width:100%;border-collapse:collapse;font-size:14.5px;}
+.inv-table th{
+  text-align:left;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  padding:10px 14px;
+  border-bottom:1.5px solid var(--line-strong);
+}
+.inv-table td{
+  padding:14px;
+  border-bottom:1px solid var(--line);
+  vertical-align:middle;
+}
+.inv-table tr:last-child td{border-bottom:none;}
+
+/* Deliverables list */
+.deliv-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 18px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+  margin-bottom:10px;
+}
+.deliv-item .deliv-name{font-weight:600;font-size:14.5px;}
+.deliv-item .deliv-date{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;
+  color:var(--ink-soft);
+}
+
+/* Next steps */
+.next-step{
+  display:flex;
+  gap:14px;
+  padding:16px 0;
+  border-bottom:1px solid var(--line);
+}
+.next-step:last-child{border-bottom:none;}
+.next-step .step-check{
+  width:20px;height:20px;
+  border-radius:5px;
+  border:1.5px solid var(--line-strong);
+  flex-shrink:0;
+  margin-top:2px;
+}
+.next-step.done .step-check{background:var(--green);border-color:var(--green);}
+
+.sample-banner{
+  background:var(--amber-soft);
+  color:var(--brass-deep);
+  text-align:center;
+  padding:10px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12.5px;
+  letter-spacing:0.03em;
+}
+
+.status-pill{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  letter-spacing:0.03em;
+  padding:5px 12px;
+  border-radius:100px;
+  font-weight:600;
+  white-space:nowrap;
+  display:inline-block;
+}
+.status-governed{background:var(--green-soft);color:var(--green);}
+.status-developing{background:var(--amber-soft);color:var(--amber);}
+.status-risk{background:var(--red-soft);color:var(--red);}

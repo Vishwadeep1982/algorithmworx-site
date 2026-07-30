@@ -37,7 +37,7 @@
     <div class="container">
       <span class="eyebrow">Contact</span>
       <h1 style="max-width:18ch;">Let's talk about where your AI program actually stands.</h1>
-      <p class="lede">Tell us a bit about your situation and we'll follow up to schedule a call. No sales script — just a real conversation about what's working, what's stuck, and whether we're a fit to help.</p>
+      <p class="lede">Tell us a bit about your situation and we'll follow up to schedule a call. No sales script, just a real conversation about what's working, what's stuck, and whether we're a fit to help.</p>
     </div>
   </section>
 
@@ -56,7 +56,7 @@
                  (https://formspree.io) or Getform, or
               2) Wire up your own backend endpoint to receive submissions.
             The JS at the bottom shows a confirmation message on submit for any
-            setup — swap in real success/error handling once a backend is connected.
+            setup, swap in real success/error handling once a backend is connected.
           -->
           <form id="contact-form" class="form-grid" name="contact" method="POST" data-netlify="true">
             <input type="hidden" name="form-name" value="contact">
@@ -88,13 +88,13 @@
             </div>
             <button type="submit" class="btn">Send & Book a Call</button>
           </form>
-          <p id="form-confirm" class="small-note" style="display:none;margin-top:16px;">Thanks — we'll be in touch shortly to schedule a time.</p>
+          <p id="form-confirm" class="small-note" style="display:none;margin-top:16px;">Thanks. We'll be in touch shortly to schedule a time.</p>
         </div>
 
         <div>
           <div class="card" style="margin-bottom:20px;">
             <h3>Prefer to see where you stand first?</h3>
-            <p>Take the 5-minute Governance Readiness Assessment before we talk — it'll make the conversation more useful for both of us.</p>
+            <p>Take the 5-minute Governance Readiness Assessment before we talk. It'll make the conversation more useful for both of us.</p>
             <a href="assessment.html" class="btn secondary" style="margin-top:16px;">Take the Assessment</a>
           </div>
           <div class="card">
@@ -160,7 +160,7 @@
     if(!hasBackend){
       e.preventDefault();
       document.getElementById('form-confirm').style.display = 'block';
-      document.getElementById('form-confirm').textContent = 'Form backend not yet connected — see the note in the page source for setup steps.';
+      document.getElementById('form-confirm').textContent = 'Form backend not yet connected. See the note in the page source for setup steps.';
     }
   });
 </script>

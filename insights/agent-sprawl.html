@@ -41,47 +41,47 @@
     </div>
 
     <div class="post-body">
-      <p>Somewhere in your organization, someone has probably wired up an AI agent this month without telling IT. Maybe it drafts emails. Maybe it reconciles invoices. Maybe it's quietly pulling records from your CRM overnight. They didn't ask permission, because they didn't think they needed to — it felt like using a slightly smarter version of a tool they already had.</p>
+      <p>Somewhere in your organization, someone has probably wired up an AI agent this month without telling IT. Maybe it drafts emails. Maybe it reconciles invoices. Maybe it's quietly pulling records from your CRM overnight. They didn't ask permission, because they didn't think they needed to. It felt like using a slightly smarter version of a tool they already had.</p>
 
       <p>Multiply that by every business unit experimenting with Copilot Studio, a low-code automation platform, or an open-source agent framework, and you get what's now called agent sprawl: a growing population of AI agents with overlapping functions, unclear ownership, and access to systems nobody formally approved.</p>
 
       <h2>Why this happened so fast</h2>
-      <p>Two forces converged. First, building an agent got radically easier — a business user with no engineering background can now assemble one in an afternoon using tools designed for exactly that. Second, the pressure to show AI results didn't wait for IT governance to catch up. Teams that moved fast got praised; teams that waited for a formal review process got left behind. The result is predictable: adoption outpaced oversight almost everywhere.</p>
+      <p>Two forces converged. First, building an agent got radically easier: a business user with no engineering background can now assemble one in an afternoon using tools designed for exactly that. Second, the pressure to show AI results didn't wait for IT governance to catch up. Teams that moved fast got praised; teams that waited for a formal review process got left behind. The result is predictable: adoption outpaced oversight almost everywhere.</p>
 
       <h2>What agent sprawl actually costs</h2>
       <p>The risk isn't abstract. A handful of concrete failure modes show up again and again:</p>
 
-      <p><strong>No one can answer basic accountability questions.</strong> If an agent takes an incorrect or damaging action, who's responsible for it? In most organizations today, the honest answer is "we're not sure" — and that answer doesn't hold up in front of a regulator, an auditor, or a customer's security questionnaire.</p>
+      <p><strong>No one can answer basic accountability questions.</strong> If an agent takes an incorrect or damaging action, who's responsible for it? In most organizations today, the honest answer is "we're not sure," and that answer doesn't hold up in front of a regulator, an auditor, or a customer's security questionnaire.</p>
 
-      <p><strong>Access accumulates invisibly.</strong> Agents built quickly are often granted broad access because it's the path of least resistance — a shared service account, an admin-level API key, a login that was already lying around. That access rarely gets revisited once the agent is running.</p>
+      <p><strong>Access accumulates invisibly.</strong> Agents built quickly are often granted broad access because it's the path of least resistance: a shared service account, an admin-level API key, a login that was already lying around. That access rarely gets revisited once the agent is running.</p>
 
       <p><strong>Redundant agents proliferate.</strong> Without central visibility, multiple teams build overlapping agents to solve the same problem, each with its own access footprint and its own gaps.</p>
 
-      <p><strong>Audits become archaeology.</strong> When a compliance review or incident response actually requires knowing what agents exist and what they can touch, teams often find themselves reconstructing that picture from scratch — which is slow, incomplete, and exactly the wrong time to be doing it for the first time.</p>
+      <p><strong>Audits become archaeology.</strong> When a compliance review or incident response actually requires knowing what agents exist and what they can touch, teams often find themselves reconstructing that picture from scratch, which is slow, incomplete, and exactly the wrong time to be doing it for the first time.</p>
 
       <h2>Governance models built for people and apps don't fit</h2>
-      <p>Most organizations already have governance: identity management for employees, approval workflows for new software, access reviews for sensitive systems. The instinct is to stretch these existing models to cover AI agents. It doesn't quite work, for a simple reason — agents aren't people and they aren't static applications. They act autonomously, they can be created by non-technical staff in minutes, and their behavior can change as the underlying model or the data they access changes. A governance model built for annual access reviews of employee accounts isn't built for something that can spin up a hundred new instances in a week.</p>
+      <p>Most organizations already have governance: identity management for employees, approval workflows for new software, access reviews for sensitive systems. The instinct is to stretch these existing models to cover AI agents. It doesn't quite work, for a simple reason: agents aren't people and they aren't static applications. They act autonomously, they can be created by non-technical staff in minutes, and their behavior can change as the underlying model or the data they access changes. A governance model built for annual access reviews of employee accounts isn't built for something that can spin up a hundred new instances in a week.</p>
 
-      <p>This is the gap that dedicated AI agent governance — including platforms like Microsoft Agent 365, which functions as a control plane specifically for agent identity, access, and monitoring — is designed to close. It doesn't replace the tools used to build agents; it sits above them, applying consistent identity and access rules regardless of which framework or team created the agent.</p>
+      <p>This is the gap that dedicated AI agent governance, including platforms like Microsoft Agent 365, which functions as a control plane specifically for agent identity, access, and monitoring, is designed to close. It doesn't replace the tools used to build agents; it sits above them, applying consistent identity and access rules regardless of which framework or team created the agent.</p>
 
       <h2>What a working model looks like</h2>
-      <p>Closing the sprawl gap doesn't require freezing AI adoption while governance catches up — that trade-off is a false one, and it's usually why governance initiatives lose executive support. A working model does four things in parallel with continued adoption:</p>
+      <p>Closing the sprawl gap doesn't require freezing AI adoption while governance catches up. That trade-off is a false one, and it's usually why governance initiatives lose executive support. A working model does four things in parallel with continued adoption:</p>
 
       <ul>
         <li><strong>Inventory first.</strong> You can't govern what you can't see. An honest, ongoing inventory of every agent, its owner, and its access footprint is the foundation everything else depends on.</li>
-        <li><strong>Give every agent an identity.</strong> Not a shared login — a managed, scoped identity the same way you'd manage a service account, so access can be reviewed, revoked, and audited individually.</li>
+        <li><strong>Give every agent an identity.</strong> Not a shared login: a managed, scoped identity the same way you'd manage a service account, so access can be reviewed, revoked, and audited individually.</li>
         <li><strong>Set a lightweight approval path.</strong> The goal isn't a six-week review board that pushes teams back to building agents in the shadows. It's a fast, clear path that's easier to follow than to avoid.</li>
         <li><strong>Monitor continuously, not annually.</strong> Agent behavior can shift with model updates or new data access. Point-in-time reviews miss that; ongoing observability catches it.</li>
       </ul>
 
       <h2>The fixable window is now</h2>
-      <p>Every organization we've worked with that waited to address agent sprawl found it harder later, not easier — more agents, more entrenched workarounds, more organizational memory lost about why a given agent exists at all. The organizations in the best position aren't the ones with zero agents deployed. They're the ones building the inventory and identity model now, while the population is still countable.</p>
+      <p>Every organization we've worked with that waited to address agent sprawl found it harder later, not easier: more agents, more entrenched workarounds, more organizational memory lost about why a given agent exists at all. The organizations in the best position aren't the ones with zero agents deployed. They're the ones building the inventory and identity model now, while the population is still countable.</p>
 
-      <p>If you're not sure where your organization stands, that's usually the first real signal it's worth finding out — before the count gets high enough that finding out becomes a project of its own.</p>
+      <p>If you're not sure where your organization stands, that's usually the first real signal it's worth finding out, before the count gets high enough that finding out becomes a project of its own.</p>
     </div>
 
     <div style="margin-top:50px;padding-top:40px;border-top:1px solid var(--line);max-width:74ch;">
-      <p style="color:var(--ink-soft);font-size:14px;margin-bottom:16px;">This is a sensitive area to get wrong quietly — if you'd like a second set of eyes on your own agent footprint, that's exactly what the assessment below is for.</p>
+      <p style="color:var(--ink-soft);font-size:14px;margin-bottom:16px;">This is a sensitive area to get wrong quietly. If you'd like a second set of eyes on your own agent footprint, that's exactly what the assessment below is for.</p>
       <a href="../assessment.html" class="btn">Take the Governance Readiness Assessment</a>
     </div>
   </div>

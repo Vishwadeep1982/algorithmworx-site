@@ -479,6 +479,69 @@ footer.site a:hover{color:#fff;}
   footer.site .footer-top{grid-template-columns:1fr;}
 }
 
+/* ---------- Photography treatment ---------- */
+/* Keeps stock photography visually consistent with the brand system —
+   desaturated + duotone-shifted toward ink/brass rather than shown in
+   raw full-saturation stock-photo color. */
+.photo-frame{
+  position:relative;
+  border-radius:var(--radius-m);
+  overflow:hidden;
+  border:1px solid var(--line);
+}
+.photo-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  filter:grayscale(85%) contrast(1.08) brightness(0.96);
+}
+.photo-frame::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(155deg, rgba(27,32,40,0.55) 0%, rgba(168,120,60,0.28) 100%);
+  mix-blend-mode:multiply;
+  pointer-events:none;
+}
+.photo-frame.light-overlay::after{
+  background:linear-gradient(155deg, rgba(27,32,40,0.32) 0%, rgba(44,82,102,0.22) 100%);
+}
+.photo-caption{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  color:var(--ink-faint);
+  margin-top:8px;
+  letter-spacing:0.02em;
+}
+
+/* Fixed-ratio variants for consistent placement */
+.photo-frame.ratio-wide{aspect-ratio:16/7;}
+.photo-frame.ratio-square{aspect-ratio:4/3;}
+.photo-frame.ratio-tall{aspect-ratio:3/4;}
+
+/* Full-bleed band photo (e.g. Insights hub header) */
+.photo-band{
+  position:relative;
+  overflow:hidden;
+}
+.photo-band img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  position:absolute;
+  inset:0;
+  filter:grayscale(85%) contrast(1.05) brightness(0.85);
+}
+.photo-band::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(27,32,40,0.75) 0%, rgba(27,32,40,0.55) 100%);
+  z-index:1;
+}
+.photo-band .container{position:relative;z-index:2;}
+
 /* ---------- Utility ---------- */
 .mt-0{margin-top:0;}
 .center{text-align:center;margin-left:auto;margin-right:auto;}

@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1200 560" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <style>
+      .label{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.06em;text-transform:uppercase;}
+      .stage-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;}
+      .stage-body{font-family:'Inter',sans-serif;font-size:13.5px;}
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="560" fill="#F6F6F3"/>
+
+  <text x="60" y="56" class="label" fill="#A8783C">ALGORITHMWORX</text>
+  <text x="60" y="94" class="stage-title" font-size="28" fill="#1B2028">The AI Governance Maturity Curve</text>
+  <text x="60" y="122" class="stage-body" fill="#525A66">Where most organizations sit today — and what moving up actually looks like.</text>
+
+  <!-- Curve axis -->
+  <line x1="100" y1="480" x2="1140" y2="480" stroke="#CFCEC6" stroke-width="2"/>
+  <line x1="100" y1="480" x2="100" y2="180" stroke="#CFCEC6" stroke-width="2"/>
+  <text x="70" y="185" text-anchor="end" class="label" fill="#8A93A0" font-size="10">GOVERNANCE MATURITY</text>
+  <text x="1140" y="502" text-anchor="end" class="label" fill="#8A93A0" font-size="10">TIME / INVESTMENT</text>
+
+  <!-- Curve path -->
+  <path d="M 100 460 C 260 455, 320 380, 420 340 C 560 280, 640 260, 780 210 C 900 175, 1000 165, 1140 160" fill="none" stroke="#A8783C" stroke-width="3"/>
+
+  <!-- Stage markers -->
+  <!-- AT RISK -->
+  <circle cx="180" cy="452" r="8" fill="#B5503F"/>
+  <rect x="110" y="200" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#F3DEDA" stroke-width="1.5"/>
+  <rect x="110" y="200" width="200" height="6" rx="3" fill="#B5503F"/>
+  <text x="130" y="234" class="label" fill="#B5503F">STAGE 1</text>
+  <text x="130" y="260" class="stage-title" fill="#1B2028">At Risk</text>
+  <text x="130" y="284" class="stage-body" fill="#525A66">
+    <tspan x="130" dy="0">No agent inventory,</tspan>
+    <tspan x="130" dy="18">no clear ownership,</tspan>
+    <tspan x="130" dy="18">no audit trail.</tspan>
+  </text>
+
+  <!-- DEVELOPING -->
+  <circle cx="460" cy="330" r="8" fill="#B8863E"/>
+  <rect x="360" y="150" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#F3E4C9" stroke-width="1.5"/>
+  <rect x="360" y="150" width="200" height="6" rx="3" fill="#B8863E"/>
+  <text x="380" y="184" class="label" fill="#B8863E">STAGE 2</text>
+  <text x="380" y="210" class="stage-title" fill="#1B2028">Developing</text>
+  <text x="380" y="234" class="stage-body" fill="#525A66">
+    <tspan x="380" dy="0">Some agents governed,</tspan>
+    <tspan x="380" dy="18">coverage inconsistent —</tspan>
+    <tspan x="380" dy="18">gaps hide here.</tspan>
+  </text>
+
+  <!-- GOVERNED -->
+  <circle cx="800" cy="207" r="8" fill="#3F7A5C"/>
+  <rect x="700" y="90" width="200" height="150" rx="12" fill="#FFFFFF" stroke="#DEEBE3" stroke-width="1.5"/>
+  <rect x="700" y="90" width="200" height="6" rx="3" fill="#3F7A5C"/>
+  <text x="720" y="124" class="label" fill="#3F7A5C">STAGE 3</text>
+  <text x="720" y="150" class="stage-title" fill="#1B2028">Governed</text>
+  <text x="720" y="174" class="stage-body" fill="#525A66">
+    <tspan x="720" dy="0">Every agent has an</tspan>
+    <tspan x="720" dy="18">identity, owner, and</tspan>
+    <tspan x="720" dy="18">monitored access.</tspan>
+  </text>
+
+  <!-- OPTIMIZED -->
+  <circle cx="1080" cy="163" r="8" fill="#2C5266"/>
+  <rect x="960" y="60" width="180" height="150" rx="12" fill="#FFFFFF" stroke="#DCE7EB" stroke-width="1.5"/>
+  <rect x="960" y="60" width="180" height="6" rx="3" fill="#2C5266"/>
+  <text x="980" y="94" class="label" fill="#2C5266">STAGE 4</text>
+  <text x="980" y="120" class="stage-title" fill="#1B2028">Optimized</text>
+  <text x="980" y="144" class="stage-body" fill="#525A66">
+    <tspan x="980" dy="0">New agents onboard</tspan>
+    <tspan x="980" dy="18">into governance by</tspan>
+    <tspan x="980" dy="18">default, automatically.</tspan>
+  </text>
+
+  <!-- Bottom note -->
+  <text x="600" y="530" text-anchor="middle" class="label" fill="#8A93A0" font-size="11">MOST ORGANIZATIONS WE ASSESS START BETWEEN "AT RISK" AND "DEVELOPING"</text>
+</svg>

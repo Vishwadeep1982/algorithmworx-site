@@ -39,7 +39,7 @@
   <div class="a-intro" id="intro-screen">
     <span class="eyebrow">5-Minute Self-Assessment</span>
     <h1>AI Governance Readiness Assessment</h1>
-    <p class="lede">Most organizations can't say how many AI agents they're running, what those agents can access, or who's accountable for them. Answer 8 quick questions to see where your program actually stands — and where the exposure is.</p>
+    <p class="lede">Most organizations can't say how many AI agents they're running, what those agents can access, or who's accountable for them. Answer 8 quick questions to see where your program actually stands, and where the exposure is.</p>
     <div class="meta-row" style="margin:0 0 28px;">
       <span><b>8</b> questions</span>
       <span><b>~5</b> minutes</span>
@@ -88,7 +88,8 @@
       </div>
 
       <div class="a-cta-box">
-        <p>This is a directional self-assessment, not an audit. Talk to us about what's actually creating risk in your environment — and how Microsoft Agent 365 or another governance approach might fit.</p>
+        <p>This is a directional self-assessment, not an audit. Talk to us about what's actually creating risk in your environment, and how Microsoft Agent 365 or another governance approach might fit.</p>
+        <p class="small-note" style="margin-bottom:16px;"><a href="assets/img/governance-maturity-curve.png" download style="color:var(--brass);text-decoration:underline;">See where this score sits on our full Maturity Curve →</a></p>
         <div class="a-cta-row">
           <a href="contact.html" class="btn">Book a Governance Readiness Call</a>
           <button class="btn secondary" onclick="restartQuiz()">Retake Assessment</button>
@@ -147,9 +148,9 @@ const questions = [
     category: "INVENTORY",
     text: "Do you have a current inventory of every AI agent, copilot, or automation tool running in your organization?",
     options: [
-      { label: "Yes — maintained and updated regularly", points: 3 },
-      { label: "Partial — we know about some, likely not all", points: 1.5 },
-      { label: "No — we don't have a formal inventory", points: 0 }
+      { label: "Yes, maintained and updated regularly", points: 3 },
+      { label: "Partial, we know about some, likely not all", points: 1.5 },
+      { label: "No, we don't have a formal inventory", points: 0 }
     ]
   },
   {
@@ -158,14 +159,14 @@ const questions = [
     options: [
       { label: "Yes, every agent has a clear, documented owner", points: 3 },
       { label: "Some do, informally", points: 1.5 },
-      { label: "No — ownership is unclear or assumed", points: 0 }
+      { label: "No, ownership is unclear or assumed", points: 0 }
     ]
   },
   {
     category: "IDENTITY & ACCESS",
     text: "Do your AI agents have their own managed identities (separate from a shared or personal login), with scoped access to only what they need?",
     options: [
-      { label: "Yes — agents have managed identities and least-privilege access", points: 3 },
+      { label: "Yes, agents have managed identities and least-privilege access", points: 3 },
       { label: "Some agents do; many use shared or over-provisioned access", points: 1 },
       { label: "Not sure / no formal approach", points: 0 }
     ]
@@ -194,7 +195,7 @@ const questions = [
     options: [
       { label: "Yes, consistently", points: 3 },
       { label: "Mostly, with some gaps we're aware of", points: 1.5 },
-      { label: "Unclear — agents may access data outside normal controls", points: 0 }
+      { label: "Unclear, agents may access data outside normal controls", points: 0 }
     ]
   },
   {
@@ -203,7 +204,7 @@ const questions = [
     options: [
       { label: "Yes, we could produce it with minimal prep", points: 3 },
       { label: "We'd need real time to assemble it", points: 1.5 },
-      { label: "No — we have little to nothing documented", points: 0 }
+      { label: "No, we have little to nothing documented", points: 0 }
     ]
   },
   {
@@ -318,15 +319,15 @@ function showResults(){
   if(scoreOutOf100 >= 75){
     band = 'GOVERNED';
     bandClass = 'status-governed';
-    desc = "You've built real governance infrastructure. The gap now is usually consistency — making sure new agents and use cases get onboarded into the same model as the ones you've already covered.";
+    desc = "You've built real governance infrastructure. The gap now is usually consistency: making sure new agents and use cases get onboarded into the same model as the ones you've already covered.";
   } else if(scoreOutOf100 >= 45){
     band = 'DEVELOPING';
     bandClass = 'status-developing';
-    desc = "You have real building blocks in place, but likely with inconsistent coverage — some agents are governed well, others are running with little oversight. That gap is usually where audit and security exposure hides.";
+    desc = "You have real building blocks in place, but likely with inconsistent coverage. Some agents are governed well, others are running with little oversight. That gap is usually where audit and security exposure hides.";
   } else {
     band = 'AT RISK';
     bandClass = 'status-risk';
-    desc = "Your AI program is likely running ahead of your ability to see or control it. This is the most common starting point we see — and the most fixable, if it's addressed before scale makes it harder.";
+    desc = "Your AI program is likely running ahead of your ability to see or control it. This is the most common starting point we see, and the most fixable, if it's addressed before scale makes it harder.";
   }
 
   const pill = document.getElementById('band-pill');
